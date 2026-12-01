@@ -15,7 +15,7 @@ AWS Certified Solutions Architect – Associate and Certified Ethical Hacker (CE
 - **Networking:** TCP/IP, DNS, DHCP, VPN, Firewalls
 - **Automation:** PowerShell, Bash
 - **Cloud & Security:** IAM, VPC, EC2, Cloud Security, Vulnerability Assessment
-- **Tools:** Git, Docker, GitHub, Virtualization
+- **Tools:** Git, Docker, GitHub, Virtualization,Zabbix, Grafana, Nagios, CloudWatch, Freshping, Sentry
 
 ### Certifications
 
