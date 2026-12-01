@@ -1,36 +1,40 @@
 # Muhammad Usman Saad
 
-### Windows & Cloud Systems Administrator | AWS | Azure | Linux | PowerShell | Active Directory | Cybersecurity
+**IT & Cloud Operations Engineer | AWS | Azure | Windows Server | Linux | PowerShell | Cybersecurity**
 
-I am an IT and Cloud Operations Engineer with 5 years of experience supporting IT infrastructure, cloud environments, systems administration and technical operations.
+IT & Cloud Operations Engineer with 5 years of experience in IT infrastructure, cloud operations, systems administration and technical support across international business environments.
 
-I am focused on building practical projects in cloud infrastructure, Windows administration, Linux, networking, automation and cloud security.
+Previously worked at **Data Zoo** and **Ivolve Technologies**, supporting IT systems, cloud operations, troubleshooting, monitoring, access management and infrastructure operations.
 
-## Technical Skills
+AWS Certified Solutions Architect – Associate and Certified Ethical Hacker (CEH), focused on cloud architecture, infrastructure security, automation and building reliable IT environments.
 
-- **Cloud:** Amazon Web Services (AWS), Microsoft Azure
+### Technical Skills
+
+- **Cloud:** AWS, Microsoft Azure
 - **Systems Administration:** Windows Server, Linux, Active Directory
-- **Automation:** PowerShell, Bash
 - **Networking:** TCP/IP, DNS, DHCP, VPN, Firewalls
-- **Security:** IAM, Cloud Security, Vulnerability Assessment
-- **Tools:** Git, GitHub, Docker, Virtualization
+- **Automation:** PowerShell, Bash
+- **Cloud & Security:** IAM, VPC, EC2, Cloud Security, Vulnerability Assessment
+- **Tools:** Git, Docker, GitHub, Virtualization
 
-## Certifications
+### Certifications
 
 - AWS Certified Solutions Architect – Associate
 - Certified Ethical Hacker (CEH)
 - Google IT Support
 - Google Cybersecurity
 
-## Hands-on Projects
+### Featured Projects
 
-- AWS Cloud Infrastructure
-- Windows Server & Active Directory Lab
-- Linux System Administration
-- AWS Security & IAM
-- PowerShell Automation
-- Cloud Infrastructure Deployment
-
+- **AWS Multi-Tier Application Architecture** – Secure, scalable application deployment using VPC, EC2, Application Load Balancer and managed AWS services.
+- **AWS Secure Infrastructure & Network Design** – Multi-subnet VPC architecture, routing, security groups, NACLs and secure connectivity.
+- **AWS Security & Threat Monitoring** – IAM security, CloudTrail, CloudWatch monitoring, security alerts and incident investigation.
+- **AWS Disaster Recovery & Backup Architecture** – Backup strategies, recovery planning, snapshots, disaster recovery and resilience.
+- **Windows Server Enterprise Lab** – Active Directory, Group Policy, DNS, DHCP and centralized administration.
+- **Infrastructure Automation with PowerShell** – Automated administration, system auditing, reporting and repetitive IT operations.
+- **Linux Server Hardening & Administration** – Secure SSH, permissions, system services, firewall configuration and monitoring.
+- **AWS CI/CD Infrastructure Deployment** – Automated infrastructure provisioning and application deployment using GitHub and AWS tools.
+- 
 ## Connect With Me
 
 - LinkedIn: https://linkedin.com/in/usman-saad-cloudops
