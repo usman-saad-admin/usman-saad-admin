@@ -33,5 +33,5 @@ I am focused on building practical projects in cloud infrastructure, Windows adm
 
 ## Connect With Me
 
-- LinkedIn: https://linkedin.com/in/muhammad-usman-saad-92aa12225
+- LinkedIn: https://linkedin.com/in/usman-saad-cloudops
 - GitHub: https://github.com/usman-saad-admin
